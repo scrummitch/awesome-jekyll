@@ -96,6 +96,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Dev Journal](https://github.com/sylhare/DevJournal) – Simple blogging theme.
 - [Academic Pages](https://github.com/academicpages/academicpages.github.io) – Jekyll template for academic CVs and profiles.
 - [Start Bootstrap for Jekyll](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll) – Bootstrap themes adapted for Jekyll.
+- [blog-template](https://github.com/rizukidesz/blog-template) – One-click personal blog template (Jekyll + Minima) with sample posts, archive, and feed.
 
 ## Showcases
 
